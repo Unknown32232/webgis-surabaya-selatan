@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<title>Sebaran Fasilitas Kesehatan Surabaya Selatan</title>
+<meta name="description" content="WebGIS sebaran fasilitas kesehatan dan cakupan layanan di Surabaya Selatan" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">+</span>
+    <div>
+      <h1>Sebaran Fasilitas Kesehatan &amp; Cakupan Layanan</h1>
+      <p>Wilayah Studi: Surabaya Selatan, Kota Surabaya</p>
+    </div>
+  </div>
+  <button id="btn-panel" class="btn-panel" aria-label="Buka panel">Panel</button>
+</header>
+
+<main class="layout">
+  <aside class="sidebar" id="sidebar">
+    <section class="card">
+      <h2>Cari Fasilitas</h2>
+      <input id="search" type="search" placeholder="Ketik nama fasilitas…" autocomplete="off" />
+      <ul id="search-results" class="search-results"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Legenda</h2>
+      <ul class="legend" id="legend-faskes">
+        <li><i class="dot" style="background:#d73027"></i>Rumah Sakit</li>
+        <li><i class="dot" style="background:#2c7bb6"></i>Klinik/Puskesmas</li>
+        <li><i class="dot" style="background:#4d9221"></i>Praktik Dokter</li>
+        <li><i class="dot" style="background:#fdb863"></i>Praktik Bidan</li>
+        <li><i class="dot" style="background:#8c510a"></i>Apotek</li>
+      </ul>
+      <ul class="legend">
+        <li><i class="swatch" style="background:rgba(238,205,109,.45);border-color:#e6a817"></i>Zona layanan primer 1 km</li>
+        <li><i class="swatch" style="background:rgba(244,109,67,.30);border-color:#d53e4f"></i>Zona layanan rujukan 3 km</li>
+        <li><i class="swatch" style="background:none;border-color:#5a5a5a"></i>Batas kecamatan</li>
+      </ul>
+      <div class="legend-scale">
+        <span>Cakupan primer per kecamatan</span>
+        <div class="ramp">
+          <i style="background:#d73027"></i><i style="background:#fc8d59"></i><i style="background:#fee08b"></i><i style="background:#d9ef8b"></i><i style="background:#91cf60"></i><i style="background:#1a9850"></i>
+        </div>
+        <div class="ramp-labels"><span>0%</span><span>50%</span><span>100%</span></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Ringkasan</h2>
+      <div class="stats" id="stats">
+        <div><strong id="stat-faskes">–</strong><span>fasilitas</span></div>
+        <div><strong id="stat-rs">–</strong><span>rumah sakit</span></div>
+        <div><strong id="stat-kec">–</strong><span>kecamatan</span></div>
+        <div><strong id="stat-cakupan">–</strong><span>cakupan 1 km</span></div>
+      </div>
+      <p class="note">Data: OpenStreetMap (ODbL) &amp; batas administrasi OSM, diolah 2026.</p>
+    </section>
+  </aside>
+
+  <div id="map"></div>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="data/data_embed.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
