@@ -2,6 +2,8 @@
 
 Aplikasi WebGIS statis berbasis **Leaflet 1.9.4** yang menampilkan hasil analisis sebaran 110 fasilitas kesehatan dan cakupan layanan di 10 kecamatan wilayah Surabaya Selatan. Dibuat untuk Tugas Akhir mata kuliah Sistem Informasi Geografis.
 
+**Demo online:** <https://unknown32232.github.io/webgis-surabaya-selatan/>
+
 ![Tampilan desktop](screenshots/preview_desktop.jpg)
 
 ## Fitur
